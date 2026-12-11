@@ -1,0 +1,11 @@
+# Upstream ACE-Step repo (clone separately, see README)
+ACE-Step-1.5/
+
+# Runtime caches
+.cache/
+__pycache__/
+*.pyc
+outputs/**/.tmp/
+
+# Local env
+.env

@@ -1,0 +1,11 @@
+{
+  "title": "test_pop",
+  "caption": "A bright, upbeat modern pop song with a catchy hook. Clean female lead vocal, warm and clear. Punchy drums, groovy bassline, shimmering synth pads, and plucky electric guitar. Feel-good, sunny, and energetic mood with a sing-along chorus.",
+  "lyrics": "[Verse]\n햇살이 창문을 두드려\n오늘은 왠지 좋은 예감\n발걸음이 가벼워져\n너에게 달려가는 길\n\n[Chorus]\n라라라 우리 함께 노래해\n하늘 높이 웃음이 번져\n라라라 지금 이 순간\n영원히 기억할 거야",
+  "language": "ko",
+  "bpm": 118,
+  "keyscale": "C major",
+  "timesignature": "4",
+  "duration": 30,
+  "seed": 42
+}
